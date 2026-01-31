@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/QtBaseGui">
+        <file>image/anticlockwise-fill.png</file>
+        <file>image/clockwise-fill.png</file>
+        <file>image/drag-move-2-line.png</file>
+        <file>image/zoom-in-fill.png</file>
+        <file>image/rectangle-line.png</file>
+        <file>image/LogoDY64.ico</file>
+        <file>close-large-fill.png</file>
+    </qresource>
+</RCC>

@@ -416,3 +416,5 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+/DocCmpDemo/DocCmpDemo/dll
+/DocCmpDemo/DocCmpDemo/旧的OCR490
